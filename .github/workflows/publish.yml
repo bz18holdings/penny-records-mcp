@@ -1,0 +1,45 @@
+# Publishes both packages when a GitHub release is published (tag vX.Y.Z; bump both versions first).
+# npm: needs the NPM_TOKEN repository secret (a granular token that can publish penny-records).
+# PyPI: trusted publishing, no secret. On pypi.org add a (pending) publisher for project
+# penny-records with this repository, workflow publish.yml and environment pypi.
+name: Publish packages
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # npm provenance
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - run: npm test
+        working-directory: packages/js
+      - run: npm publish --provenance --access public
+        working-directory: packages/js
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+  pypi:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write # PyPI trusted publishing
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install build && python -m build
+        working-directory: packages/python
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: packages/python/dist

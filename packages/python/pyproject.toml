@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "penny-records"
+version = "0.1.0"
+description = "Business, industry and public records for AI agents, sold by the call: SEC filings, company financials, licences, permits and zoning, flood and hazard risk, recalls, economic data. MCP bridge, CLI and client."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Penny Records", email = "data@pennyrecords.com" }]
+keywords = [
+  "mcp", "mcp-server", "model-context-protocol", "ai-agents", "public-records", "sec-edgar",
+  "company-data", "business-data", "government-data", "open-data", "flood-zone", "economic-data",
+  "data-api", "claude", "chatgpt", "langchain",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://pennyrecords.com"
+Documentation = "https://pennyrecords.com/docs"
+Source = "https://github.com/bz18holdings/penny-records-mcp"
+Tools = "https://pennyrecords.com/tools"
+
+[project.scripts]
+penny-records = "penny_records.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/penny_records"]
