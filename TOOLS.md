@@ -2,7 +2,7 @@
 
 # Every tool
 
-282 tools. Call any of them over MCP (`https://api.pennyrecords.com/mcp`), over REST (`https://api.pennyrecords.com/v1/...`, described in [openapi.json](https://api.pennyrecords.com/openapi.json)), or with the `penny-records` package. Every answer includes the source links it came from. Failed calls are free.
+283 tools. Call any of them over MCP (`https://api.pennyrecords.com/mcp`), over REST (`https://api.pennyrecords.com/v1/...`, described in [openapi.json](https://api.pennyrecords.com/openapi.json)), or with the `penny-records` package. Every answer includes the source links it came from. Failed calls are free.
 
 | Tool | What it answers | Price | Dataset |
 | --- | --- | --- | --- |
@@ -157,6 +157,7 @@
 | [`get_next_release`](https://pennyrecords.com/tools/get_next_release) | Next CPI, jobs, GDP or Fed date plus the latest figure | 1¢ | Economic release calendar |
 | [`get_nonprofit_financials`](https://pennyrecords.com/tools/get_nonprofit_financials) | Revenue, spending split, net assets and history from Form 990s | 3.5¢ | Nonprofit financials and peer benchmarks (IRS Form 990) |
 | [`get_occupation_wages`](https://pennyrecords.com/tools/get_occupation_wages) | Salary ranges for a job title in a metro or state | 2¢ | Jobs, unemployment and wages by area and occupation |
+| [`get_official_limits`](https://pennyrecords.com/tools/get_official_limits) | 2027 tax brackets, 401(k)/HSA limits, Social Security and minimum wages | 1¢ | Official yearly limits: tax brackets, 401(k), HSA, Social Security, minimum wage |
 | [`get_ownership_trend`](https://pennyrecords.com/tools/get_ownership_trend) | Holders, shares and value per quarter, with changes | 6.5¢ | Hedge fund and institutional holdings (SEC 13F) |
 | [`get_pce_inflation`](https://pennyrecords.com/tools/get_pce_inflation) | Monthly PCE and core PCE inflation, income, spending and saving | 1¢ | US GDP, personal income and PCE inflation (BEA) |
 | [`get_private_raise_trends`](https://pennyrecords.com/tools/get_private_raise_trends) | Is private fundraising up or down, where and in what | 4¢ | Private fundraising (SEC Form D) |

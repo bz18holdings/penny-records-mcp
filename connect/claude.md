@@ -2,11 +2,11 @@
 
 # Add Penny Records to Claude
 
-Who can: Claude on the web, desktop and mobile apps. Plans differ in how many custom connectors you can add.
+Who can: Claude on the web, desktop and mobile apps. On a work plan, an admin may need to allow it first.
 
-1. Open **Settings › Connectors** and choose **Add custom connector**.
-2. Name it **Penny Records** (exactly that, so shared Penny Records artifacts find it) and paste `https://api.pennyrecords.com/all/mcp`, which gives Claude every tool.
-3. Choose **Connect**. A Penny Records sign-in page opens. Paste your API key (or create a free account) and choose **Allow**. You only do this once.
+1. Open **Settings › Connectors**, browse the directory and search for **Penny Records**.
+2. Choose **Connect**. A Penny Records sign-in page opens. Paste your API key (or create a free account) and choose **Allow**. You only do this once.
+3. Not in your search results? Choose **Add custom connector** instead, name it **Penny Records** (exactly that, so shared Penny Records artifacts find it) and paste `https://api.pennyrecords.com/all/mcp`.
 
 **Using it:** Ask in plain words. Claude picks the tool.
 
