@@ -17,7 +17,7 @@ import { PennyRecords } from "penny-records";
 const pr = new PennyRecords(); // reads PENNY_RECORDS_API_KEY; keep it server-side
 
 // Free: which tool answers this?
-const { tools } = await pr.findTool("is this contractor licensed in Texas");
+const { tools } = await pr.findTool("is this contractor licensed in Florida");
 
 // Run any tool by name. Arguments go in a POST body, never the URL.
 const zone = await pr.call("get_flood_zone", { address: "10 Ocean Ave, Milford, CT 06460" });

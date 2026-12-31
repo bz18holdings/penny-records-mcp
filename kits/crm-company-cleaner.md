@@ -6,7 +6,7 @@ A cleaned, de-duplicated company list: consistent names and legal forms, DBA nam
 
 For: RevOps and CRM admins, procurement teams and data engineers.
 
-Cost of one run: 12¢; the 100 free calls a new key starts with cover 8 runs. Plus verify_business at 4¢, only when the user chooses it.
+Cost of one run: 12¢; the 100 free calls a new key starts with cover 8 runs. Plus verify_business at 3¢, only when the user chooses it.
 
 ## Tools in one run
 
@@ -24,7 +24,7 @@ Data access, use whichever fits where this app runs:
 - REST (web apps, no-code tools, scripts): GET requests from server-side code only, with the header "Authorization: Bearer <key from the PENNY_KEY secret>". Never put the key in browser code. Example calls:
   https://api.pennyrecords.com/v1/building-blocks/company-names?name=ACME%20WIDGETS,%20L.L.C.%20DBA%20ACME
   https://api.pennyrecords.com/v1/id-resolver/organization?name=Apple%20Inc.
-  https://api.pennyrecords.com/v1/packs/verify?name=lakeway%20pool&state=TX&kind=contractor
+  https://api.pennyrecords.com/v1/packs/verify?name=lakeway%20pool&state=FL&kind=contractor
 - Each tool's inputs and outputs: https://pennyrecords.com/tools/<tool name>.md
 - While building (free, no data charges): get_sample_data with a tool's name gives real, dated example rows to build the screens and types on (they are a labelled sample, so switch to live calls before launch); preflight_calls checks the planned calls and their arguments before anything runs; estimate_cost prices a month of use.
 

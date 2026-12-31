@@ -14,7 +14,7 @@ Who can: Meta AI with the Muse model, in the US and Canada, on the web, in the M
 
 ## Try asking
 
-- "Use Penny Records: is this contractor licensed in Texas?"
+- "Use Penny Records: is this contractor licensed in Florida?"
 - "Has this baby stroller been recalled?"
 
 Same guide on the site: https://pennyrecords.com/connect/muse
