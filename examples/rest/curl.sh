@@ -5,7 +5,7 @@ API=https://api.pennyrecords.com
 AUTH="Authorization: Bearer ${PENNY_RECORDS_API_KEY:?set PENNY_RECORDS_API_KEY}"
 
 # Free: which tool answers this?
-curl -sG -H "$AUTH" "$API/v1/catalog/find" --data-urlencode "q=is this contractor licensed in Texas"
+curl -sG -H "$AUTH" "$API/v1/catalog/find" --data-urlencode "q=is this contractor licensed in Florida"
 
 # Flood zone for an address
 curl -sG -H "$AUTH" "$API/v1/flood/zone" --data-urlencode "address=10 Ocean Ave, Milford, CT 06460"

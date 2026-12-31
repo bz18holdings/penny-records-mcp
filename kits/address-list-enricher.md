@@ -6,7 +6,7 @@ Paste or upload a list of addresses and get it back standardized, geocoded and t
 
 For: Sales ops, field teams, franchise developers and anyone with a spreadsheet of business or site addresses.
 
-Cost of one run: 13¢; the 100 free calls a new key starts with cover 14 runs. Plus zip_to_county at 1¢, only when the user chooses it.
+Cost of one run: 11.5¢; the 100 free calls a new key starts with cover 14 runs. Plus zip_to_county at 1¢, only when the user chooses it.
 
 ## Tools in one run
 

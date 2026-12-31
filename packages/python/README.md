@@ -17,7 +17,7 @@ from penny_records import PennyRecords
 pr = PennyRecords()  # reads PENNY_RECORDS_API_KEY; keep it server-side
 
 # Free: which tool answers this?
-print(pr.find_tool("is this contractor licensed in Texas"))
+print(pr.find_tool("is this contractor licensed in Florida"))
 
 # Run any tool by name. Arguments go in a POST body, never the URL.
 zone = pr.call("get_flood_zone", address="10 Ocean Ave, Milford, CT 06460")

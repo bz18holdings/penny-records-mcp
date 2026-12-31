@@ -38,7 +38,7 @@ Always:
 - Show the source links each answer returns ("sources") next to the figures they support, and the date the data was fetched.
 - If an answer comes back empty, say so plainly and show its next_steps, rather than guessing.
 - Keep calls to the ones listed above for each run (each call has a small per-call price).
-- Keep this note visible in the app: "Counts come from the public NPI registry by county. The app shows aggregates, not individual providers."
+- Keep this note visible in the app: "Counts come from the CMS provider file by county. The app shows aggregates, not individual providers."
 ```
 
 ## What the app shows
@@ -53,4 +53,4 @@ Always:
 
 Re-run monthly: the provider registry updates weekly, so new entrants show up quickly.
 
-Note: Counts come from the public NPI registry by county. The app shows aggregates, not individual providers.
+Note: Counts come from the CMS provider file by county. The app shows aggregates, not individual providers.

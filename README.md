@@ -48,7 +48,7 @@ Get a key (100 free calls, no card): https://pennyrecords.com/account
 from penny_records import PennyRecords
 
 pr = PennyRecords()  # reads PENNY_RECORDS_API_KEY
-print(pr.find_tool("is this contractor licensed in Texas"))   # free
+print(pr.find_tool("is this contractor licensed in Florida"))   # free
 zone = pr.call("get_flood_zone", address="10 Ocean Ave, Milford, CT 06460")
 print(zone["sources"])
 ```

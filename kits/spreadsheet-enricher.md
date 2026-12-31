@@ -6,7 +6,7 @@ Upload a CSV of businesses or addresses and download it back with county, tract 
 
 For: Insurance brokers, sales ops, CRE and franchise teams, procurement and anyone handed a spreadsheet of businesses or sites.
 
-Cost of one run: $2.00. Plus get_county_context_pack at 3¢, only when the user chooses it.
+Cost of one run: $2.00. Plus get_county_context_pack at 2.5¢, only when the user chooses it.
 
 ## Tools in one run
 
@@ -29,7 +29,7 @@ Data access, use whichever fits where this app runs:
 Build a "Spreadsheet enricher" app.
 - Input: a CSV upload (or pasted table) of businesses or sites, up to 500 rows. Keep the user's own columns as they are.
 - Give each row an id (its row number) and send the rows to enrich_list in POST batches of 50 as csv (the header row plus 50 rows) or as rows objects with id, name, address, city, state, zip, ein, ticker, naics. Never put rows in a URL.
-- Checkboxes for what to add (the add input): place, flood, hazard, area, company, industry, nonprofit are on by default; licence (CT, TX, FL) and sanctions (+2¢ a row) only when ticked. Show the price before running: rows × 2¢ (4¢ with sanctions).
+- Checkboxes for what to add (the add input): place, flood, hazard, area, company, industry, nonprofit are on by default; licence (Florida contractors) and sanctions (+2¢ a row) only when ticked. Show the price before running: rows × 2¢ (4¢ with sanctions).
 - Join each answer row back to the user's row by id. Show a table with the user's columns first, then county, county FIPS, tract, metro, flood zone, flood risk, county risk rating, county per-capita income, unemployment, SEC ticker, NAICS title and status. Grey out rows with status nothing_found (they were not charged).
 - Add a "Download CSV" button (or use format=csv and append the returned columns). Keep the file in the page only: never store or log it.
 

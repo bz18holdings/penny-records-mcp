@@ -22,7 +22,7 @@ export class PennyRecordsError extends Error {
 
 /**
  * const pr = new PennyRecords({ apiKey: process.env.PENNY_RECORDS_API_KEY });
- * const { tools } = await pr.findTool("is this contractor licensed in Texas");
+ * const { tools } = await pr.findTool("is this contractor licensed in Florida");
  * const answer = await pr.call("get_flood_zone", { address: "10 Ocean Ave, Milford, CT 06460" });
  */
 export class PennyRecords {
